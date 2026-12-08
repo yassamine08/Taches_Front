@@ -1,0 +1,26 @@
+
+<h3>Nouvelle tâche</h3>
+
+<form [formGroup]="formulaire" (ngSubmit)="soumettre()">
+  <input
+    type="text"
+    formControlName="titre"
+    placeholder="Titre de la tâche"
+  />
+
+  <button type="submit" [disabled]="envoi()">
+    Ajouter
+  </button>
+</form>
+
+@if (titre.touched && titre.hasError('required')) {
+  <p class="erreur">Le titre est obligatoire.</p>
+}
+
+@if (titre.hasError('maxlength')) {
+  <p class="erreur">Le titre ne doit pas dépasser 100 caractères.</p>
+}
+
+@if (erreur()) {
+  <p class="erreur">{{ erreur() }}</p>
+}

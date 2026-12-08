@@ -1,0 +1,17 @@
+<a routerLink="/">&larr; Retour à la liste</a>
+
+@if (erreur()) {
+  <p class="erreur">{{ erreur() }}</p>
+} @else if (tache(); as t) {
+  <h2>Tâche n°{{ t.id }}</h2>
+
+  <dl>
+    <dt>Titre</dt>
+    <dd>{{ t.titre }}</dd>
+
+    <dt>État</dt>
+    <dd>{{ t.terminee ? 'Terminée' : 'À faire' }}</dd>
+  </dl>
+} @else {
+  <p>Chargement…</p>
+}

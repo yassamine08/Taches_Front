@@ -1,0 +1,68 @@
+
+body {
+  font-family: system-ui, sans-serif;
+  margin: 0;
+  background: #f5f6f8;
+  color: #1f2f4a;
+}
+
+.entete {
+  background: #1f2f4a;
+  padding: 0.75rem 1.5rem;
+}
+
+.entete a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.entete h1 {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+main {
+  max-width: 40rem;
+  margin: 1.5rem auto;
+  padding: 0 1rem;
+}
+
+form {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+input {
+  flex: 1;
+  padding: 0.4rem;
+}
+
+button {
+  padding: 0.4rem 0.9rem;
+  cursor: pointer;
+}
+
+.liste {
+  list-style: none;
+  padding: 0;
+}
+
+.liste li {
+  display: flex;
+  justify-content: space-between;
+  background: #fff;
+  padding: 0.6rem 0.8rem;
+  margin-bottom: 0.4rem;
+  border-radius: 4px;
+}
+
+.terminee {
+  text-decoration: line-through;
+  color: #7a869a;
+}
+
+.erreur {
+  color: #b00020;
+}

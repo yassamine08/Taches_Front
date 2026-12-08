@@ -1,0 +1,21 @@
+
+<h2>Mes tâches</h2>
+
+<app-formulaire-tache (creee)="ajouter($event)" />
+@if (chargement()) {
+  <p>Chargement des tâches…</p>
+} @else if (erreur()) {
+  <p class="erreur">{{ erreur() }}</p>
+  <button (click)="charger()">Réessayer</button>
+} @else if (taches().length === 0) {
+  <p>Aucune tâche pour le moment. Ajoutez la première !</p>
+} @else {
+  <ul class="liste">
+    @for (tache of taches(); track tache.id) {
+    <li>
+    <span [class.terminee]="tache.terminee">{{ tache.titre }}</span>
+    <a [routerLink]="['/detail', tache.id]">Détail</a>
+    </li>
+    }
+  </ul>
+}
